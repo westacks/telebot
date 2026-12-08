@@ -68,16 +68,6 @@ test('synthesize returns same instance if already correct type', function () {
         language_code: null,
         is_premium: null,
         added_to_attachment_menu: null,
-        can_join_groups: null,
-        can_read_all_group_messages: null,
-        supports_guest_queries: null,
-        supports_inline_queries: null,
-        can_connect_to_business: null,
-        has_main_web_app: null,
-        has_topics_enabled: null,
-        allows_users_to_create_topics: null,
-        can_manage_bots: null,
-        supports_join_request_queries: null,
     );
 
     $result = synthesize($user, User::class);

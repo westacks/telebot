@@ -59,7 +59,9 @@ function synthesize(mixed $data, string $target): mixed
     }
 
     if ($target === InputFile::class) {
-        return new $target($data);
+        return is_a($data, InputFile::class)
+            ? $data
+            : new InputFile($data);
     }
 
     if (! class_exists($target)) {
