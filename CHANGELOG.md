@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 4.13.0 - 2026-12-14
+
+### What's Changed
+
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/157
+
+**Full Changelog**: https://github.com/westacks/telebot/compare/4.12.1...4.13.0
+
 ## 4.12.1 - 2026-12-08
 
 Fixes #158
@@ -14,7 +22,7 @@ Fixes #158
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/156
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/156
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.11.0...4.12.0
 
@@ -22,7 +30,7 @@ Fixes #158
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/155
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/155
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.10.1...4.11.0
 
@@ -30,7 +38,7 @@ Fixes #158
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/154
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/154
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.10.0...4.10.1
 
@@ -38,8 +46,8 @@ Fixes #158
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/151
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/152
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/151
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/152
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.9.1...4.10.0
 
@@ -53,9 +61,9 @@ Fixes #158
 
 #### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/148
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/149
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/150
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/148
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/149
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/150
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.8.10...4.9.0
 
@@ -63,7 +71,7 @@ Fixes #158
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/147
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/147
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.8.9...4.8.10
 
@@ -75,7 +83,7 @@ Fixes #158
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/146
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/146
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.8.7...4.8.8
 
@@ -109,8 +117,8 @@ Bot API 10.1
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/144
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/145
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/144
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/145
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.7.0...4.8.0
 
@@ -120,7 +128,7 @@ Bot API 10.0
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/143
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/143
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.6.0...4.7.0
 
@@ -130,8 +138,8 @@ Bot API 10.0
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/140
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/141
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/140
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/141
 * Fix UpdateHandler null exception when chat() is null by @ahurov in https://github.com/westacks/telebot/pull/142
 
 ### New Contributors
@@ -146,7 +154,7 @@ Bot API 9.5
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/139
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/139
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.4.0...4.5.0
 
@@ -156,7 +164,7 @@ Bot API v9.4
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/138
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/138
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.3.0...4.4.0
 
@@ -166,8 +174,8 @@ Bot API v9.3
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/134
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/136
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/134
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/136
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.2.4...4.3.0
 
@@ -199,7 +207,7 @@ Bot API v9.3
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/130
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/130
 * Breaking changes (3.x to 4.x migration fix) by @JhnBer in https://github.com/westacks/telebot/pull/131
 
 ### New Contributors
@@ -214,8 +222,8 @@ Bot API v9.3
 
 #### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/128
-* [AUTO] Update Telegram Bot API by @github-actions[bot] in https://github.com/westacks/telebot/pull/129
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/128
+* \[AUTO\] Update Telegram Bot API by @github-actions\[bot\] in https://github.com/westacks/telebot/pull/129
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.1.1...4.2.0
 
@@ -223,7 +231,7 @@ Bot API v9.3
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/127
+* \[AUTO\] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/127
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.1.0...4.1.1
 
@@ -231,7 +239,7 @@ Bot API v9.3
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/126
+* \[AUTO\] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/126
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.0.6...4.1.0
 
@@ -255,8 +263,8 @@ Bot API v9.3
 
 ### What's Changed
 
-* [AUTO] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/119
-* [AUTO] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/120
+* \[AUTO\] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/119
+* \[AUTO\] Update Telegram Bot API by @github-actions in https://github.com/westacks/telebot/pull/120
 
 **Full Changelog**: https://github.com/westacks/telebot/compare/4.0.1...4.0.2
 
